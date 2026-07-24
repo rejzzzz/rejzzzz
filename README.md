@@ -47,13 +47,7 @@ Final-year CSE student building production-grade backend systems in Go & Python,
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rejzzzz&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rejzzzz&theme=tokyonight&hide_border=true" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rejzzzz&theme=tokyo-night&hide_border=true" />
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/rejzzzz?style=social" />
