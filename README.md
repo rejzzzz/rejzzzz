@@ -5,11 +5,6 @@
 Final-year CSE student building production-grade backend systems in Go & Python, with a growing focus on AI engineering — LLM fine-tuning, RAG, and agentic systems.
 </p>
 
-<p align="center">
-  <a href="https://rejwanul.dev"><img src="https://img.shields.io/badge/Portfolio-rejwanul.dev-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/rejwanul06/"><img src="https://img.shields.io/badge/LinkedIn-rejwanul06-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
-
 ---
 
 ### 🚀 About Me
