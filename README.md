@@ -11,7 +11,7 @@ Final-year CSE student building production-grade backend systems in Go & Python,
 
 - 🎓 Final-year CSE @ **IIIT Sri City** (Class of 2027)
 - 💼 Past Internship @ **[ASOasis Tech](https://github.com/ASOasis-Tech)** — Go, AWS Lambda, Flutter, OpenAI APIs, RAG pipelines
-- 🧠 Building in AI engineering — LLM fine-tuning, RAG, agentic systems, multilingual TTS
+- 🧠 Building in AI engineering — LLM fine-tuning, RAG, agentic systems
 - 🛠️ Past internship @ **[PrimeBeds](https://github.com/PrimeBeds)** — Selenium, React Native
 - 🌱 Active open-source contributor (gofiber, DuneTrace)
 
