@@ -1,5 +1,4 @@
 <h1 align="center">Hi, I'm Rejwanul 👋</h1>
----
 
 
 ### ⚙️ Tech Stack
@@ -23,16 +22,6 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 
-
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/rejzzzz?style=social" />
-  <img src="https://img.shields.io/badge/Public%20Repos-34-181717?style=flat-square&logo=github" />
-  <img src="https://img.shields.io/badge/Achievements-Pull%20Shark%20x2%20·%20Pair%20Extraordinaire-181717?style=flat-square&logo=github" />
-</p>
-
-
----
 
 <p align="center">
   📫 Reach out via <a href="https://rejwanul.dev">rejwanul.dev</a>, <a href="https://www.linkedin.com/in/rejwanul06/">LinkedIn</a>, or <a href="mailto:officialrejwanul@gmail.com">officialrejwanul@gmail.com</a>
