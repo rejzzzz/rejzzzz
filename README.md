@@ -1,19 +1,6 @@
 <h1 align="center">Hi, I'm Rejwanul 👋</h1>
-<h3 align="center">SDE • AI Engineer in the making — building backend systems & agentic AI</h3>
-
-<p align="center">
-Final-year CSE student building production-grade backend systems in Go & Python, with a growing focus on AI engineering — LLM fine-tuning, RAG, and agentic systems.
-</p>
-
 ---
 
-### 🚀 About Me
-
-- 🎓 Final-year CSE @ **IIIT Sri City** (Class of 2027)
-- 💼 Past Internship @ **[ASOasis Tech](https://github.com/ASOasis-Tech)** — Go, AWS Lambda, Flutter, OpenAI APIs, RAG pipelines
-- 🧠 Building in AI engineering — LLM fine-tuning, RAG, agentic systems
-- 🛠️ Past internship @ **[PrimeBeds](https://github.com/PrimeBeds)** — Selenium, React Native
-- 🌱 Active open-source contributor (gofiber, DuneTrace)
 
 ### ⚙️ Tech Stack
 
